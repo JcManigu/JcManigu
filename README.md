@@ -5,9 +5,9 @@ ICT student. I like coding, Windows, Linux, and computers. I'm learning computer
 Fun fact: Hopefully AI doesn't replace me before I finish learning. 🤣 
 <h1></h1>
 <a href='https://api.jcmainclr.top/api/v3/get_music?uid=odul82kwgnci0steg1h0nftsz'>
- <img src='https://api.jcmainclr.top/api/v3/spotify/gif/?uid=odul82kwgnci0steg1h0nftsz'> </a>  
- 
 
+ [![spotify-github-profile](https://api.jcmainclr.top/api/v3/spotify/gif/?uid=odul82kwgnci0steg1h0nftsz)
+  </a>  
 <b>What I Enjoy:</b>
 - Technology
 - Cycling

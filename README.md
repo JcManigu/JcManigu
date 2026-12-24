@@ -10,7 +10,7 @@ Fun fact: Hopefully AI doesn't replace me before I finish learning. 🤣
 
 
 
-<img src='https://api.jcmainclr.top/api/discord_rpc/spotify?id=1237396673098027029' width='600'>
+<img src='https://api.jcmainclr.top/api/v3/spotify/view/?uid=odul82kwgnci0steg1h0nftsz' width='600'>
 <b>What I Enjoy:</b>
 - Technology
 - Cycling

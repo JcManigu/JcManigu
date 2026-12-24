@@ -6,7 +6,7 @@ Fun fact: Hopefully AI doesn't replace me before I finish learning. 🤣
 <h1></h1>
 <a href='https://api.jcmainclr.top/api/v3/get_music?uid=odul82kwgnci0steg1h0nftsz'>
 
- ![spotify-github-profile](https://api.jcmainclr.top/api/v3/spotify/gif/?uid=odul82kwgnci0steg1h0nftsz)
+ ![spotify-github-profile](https://test.jcmainclr.top/api/v3/spotify/gif/?uid=odul82kwgnci0steg1h0nftsz)
   </a>  
 <b>What I Enjoy:</b>
 - Technology
